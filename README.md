@@ -93,6 +93,7 @@ The full list is also available as [`free-icon-resources-notion.csv`](free-icon-
 | 38 | [Entypo](http://www.entypo.com) | 411 carefully crafted pictograms by Daniel Bruce |
 | 39 | [Ikonate](https://ikonate.com) | Fully customizable & accessible vector icons |
 | 40 | [System UIcons](https://systemuicons.com) | 400+ free MIT system icons |
+| 41 | [MORE Icons](https://moreicons.vercel.app) | 1,338 free MIT icons in Outline and Solid, PNG, React and shadcn install |
 
 ### Premium & Freemium Sets
 
