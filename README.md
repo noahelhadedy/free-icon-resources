@@ -18,7 +18,7 @@ The full list is also available as [`free-icon-resources-notion.csv`](free-icon-
 **Icon Libraries**
 
 - [Open-Source Icon Sets](#open-source-icon-sets) — 40
-- [Premium & Freemium Sets](#premium--freemium-sets) — 20
+- [Premium & Freemium Sets](#premium--freemium-sets) — 21
 
 **Search & Marketplaces**
 
@@ -118,6 +118,7 @@ The full list is also available as [`free-icon-resources-notion.csv`](free-icon-
 | 18 | [Freepik Icons](https://www.freepik.com/icons) | Huge free icon library (attribution) |
 | 19 | [IconArchive](https://iconarchive.com) | 700,000+ icons searchable by category |
 | 20 | [Findicons](http://findicons.com) | Classic searchable icon archive |
+| 21 | [BlendIcons](https://blendicons.com/) | 350K+ free icons in 8 matching styles, SVG/PNG, no login |
 
 ## Search & Marketplaces
 
